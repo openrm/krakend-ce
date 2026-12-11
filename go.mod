@@ -124,7 +124,6 @@ require (
 	github.com/geetarista/go-bloomd v0.0.0-20140722181834-7f8e8a358bec // indirect
 	github.com/getsentry/sentry-go v0.11.0 // indirect
 	github.com/gin-contrib/sse v1.1.0 // indirect
-	github.com/go-jose/go-jose/v3 v3.0.5 // indirect
 	github.com/go-jose/go-jose/v4 v4.1.6 // indirect
 	github.com/go-kit/log v0.2.1 // indirect
 	github.com/go-logfmt/logfmt v0.6.0 // indirect
@@ -183,7 +182,7 @@ require (
 	github.com/kpacha/opencensus-influxdb v0.0.0-20180520162117-1b490a38de4c // indirect
 	github.com/krakend/binder v0.0.0-20250826131726-e91a8a754ef8 // indirect
 	github.com/krakend/flatmap v1.2.0 // indirect
-	github.com/krakend/go-auth0/v2 v2.0.4 // indirect
+	github.com/krakend/go-auth0/v2 v2.0.5 // indirect
 	github.com/krakend/httpcache v1.1.1 // indirect
 	github.com/krakend/lru v0.0.0-20250121172718-0e3a6eab620d // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
@@ -291,7 +290,7 @@ require (
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
 
-replace github.com/krakend/krakend-jose/v2 => github.com/openrm/krakend-jose/v2 v2.0.6-0.20260929040551-d82f1e6cc331
+replace github.com/krakend/krakend-jose/v2 => github.com/openrm/krakend-jose/v2 v2.0.6-0.20261211021958-c263d2dc4eed
 
 replace github.com/krakend/krakend-cel/v2 => github.com/openrm/krakend-cel/v2 v2.0.2-0.20260929040542-63b342a4c463
 
