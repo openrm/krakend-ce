@@ -23,7 +23,7 @@ DOCKER_WDIR := /tmp/fpm
 DOCKER_FPM := devopsfaith/fpm
 GOLANG_VERSION := 1.26.12
 GLIBC_VERSION := $(shell sh find_glibc.sh)
-ALPINE_VERSION := 3.23
+ALPINE_VERSION := 3.24
 OS_TAG :=
 EXTRA_LDFLAGS :=
 
